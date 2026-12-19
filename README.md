@@ -1,7 +1,5 @@
 
-# Data Science Internship - Week 1 Assignment
-
-## WeIntern Pvt Ltd
+# Data Science - Week 1 Assignment
 
 ### Project Overview
 

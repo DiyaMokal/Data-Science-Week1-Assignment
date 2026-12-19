@@ -268,3 +268,11 @@ This project demonstrates an end-to-end data analytics workflow, starting from r
 The analysis helps understand business performance, identify sales patterns, and explore customer purchasing behavior through data-driven insights.
 
 ---
+
+## Author
+
+**Name:** Diya Mokal
+
+**Assignment:** Week 1
+
+**Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, VS Code, Jupyter Notebook

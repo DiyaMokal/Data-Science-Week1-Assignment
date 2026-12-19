@@ -126,7 +126,9 @@ Created different visualizations to communicate important business insights.
 
 The dashboard combines KPI cards and multiple charts to provide an overview of sales performance.
 
-**Output:** Charts and dashboard image.
+### Dashboard Preview
+
+![Superstore Sales Dashboard](Data-Science-Week1-Assignment/outputs/dashboard/dashboard_mockup.png)
 
 ---
 
